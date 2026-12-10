@@ -32,12 +32,8 @@ Thus, a 3D solid model was successfully created from a 2D sketch using the Pad f
 <img width="1600" height="850" alt="WhatsApp Image 2026-12-10 at 9 33 10 PM" src="https://github.com/user-attachments/assets/58ff4893-5330-4ec1-9d7f-3ace3f27341b" />
 <img width="1600" height="852" alt="WhatsApp Image 2026-12-10 at 9 33 11 PM" src="https://github.com/user-attachments/assets/e6fbc7b0-fd6d-4119-939f-b3afb3cb662e" />
 
- 
 
-**Paste the experiment output screenshot here.**
-
-### Drive Link: 
-                https://drive.google.com/file/d/1ebezzH44vErhxqvC2KbJv86sQc0GBuO_/view?usp=drivesdk
+**Drive Link: https://drive.google.com/file/d/1ebezzH44vErhxqvC2KbJv86sQc0GBuO_/view?usp=drivesdk
                 https://drive.google.com/file/d/1E7H4satUrBbEQnMhwOC0T-jcwUPLvrbB/view?usp=drivesdk
 
  
