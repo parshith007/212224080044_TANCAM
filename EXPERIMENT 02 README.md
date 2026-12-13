@@ -1,6 +1,6 @@
 # EXPERIMENT 02
 
-## Title: Use of Rib and Shaft Features (Part Design)
+## Title: Part Design 
 
 ### Aim:
 To create a 3D solid model using the Rib and Shaft features in CATIA V5 Part Design by generating material along a defined profile and rotating a sketch around an axis.
@@ -30,8 +30,8 @@ To create a 3D solid model using the Rib and Shaft features in CATIA V5 Part Des
 Thus, 3D solid models were successfully created using the Rib and Shaft features in CATIA V5 Part Design.
 
 ### Output:
+<img width="1600" height="610" alt="WhatsApp Image 2026-12-12 at 12 34 06 PM" src="https://github.com/user-attachments/assets/03f43247-6c39-4419-afae-bec5536d3587" />
 
-<img width="655" height="461" alt="Screenshot 2026-12-10 221413" src="https://github.com/user-attachments/assets/e6ec70a1-4717-433f-a524-2e5a735f30a2" />
 
 
-### Drive Link: https://drive.google.com/file/d/1CkwJcDehRGLP23Gq-_Olgr4UW3lchWED/view?usp=drivesdk
+### Drive Link:https://drive.google.com/file/d/1LPOdWMNOpAglPiArPzOllFeH1L4csFji/view?usp=drivesdk
