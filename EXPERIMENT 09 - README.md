@@ -30,7 +30,8 @@ To perform simulation and structural analysis of a 3D mechanical component using
 Thus, the structural simulation and analysis of the 3D mechanical component were successfully performed using CATIA V5, and the displacement and stress distribution were evaluated.
 
 ### Output:
-<img width="1600" height="857" alt="image" src="https://github.com/user-attachments/assets/bb303129-71be-4f02-9575-a8d01573206e" />
+<img width="1600" height="652" alt="WhatsApp Image 2026-12-12 at 12 33 20 PM" src="https://github.com/user-attachments/assets/3b7ecbf8-520e-4375-a1d2-40824e015ace" />
+
 
 ### Drive Link:
-https://drive.google.com/file/d/1-vUOp6BrLv15nOfSdXG_PLJ2M8UKys-g/view?usp=drivesdk
+https://drive.google.com/file/d/1wDcsWcJZEB1Tq7z_NEVBnWnc4Vwsp4PP/view?usp=drivesdk
